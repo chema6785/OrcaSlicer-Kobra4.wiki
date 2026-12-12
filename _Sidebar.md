@@ -24,7 +24,6 @@
 
 **Conectar**
 - [[OrcaSlicer del PC|OrcaSlicer-del-PC]]
-- [[Home Assistant|Home-Assistant]]
 
 **Por dentro**
 - [[Cómo está hecho|Cómo-está-hecho]]

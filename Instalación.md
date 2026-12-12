@@ -26,7 +26,7 @@ Kobra 4 Server lamina con el fork **OrcaSlicer-Kobra4**, que trae la Kobra 4 y l
 | **Conexión** | Normalmente no hay que tocar nada (el token llega desde Orca). **Leer del fork** lee el token guardado en disco y lo prueba antes de usarlo; **Pegar token…** lo pone a mano; **Cambiar…** busca `orca-slicer.exe` si está en otro sitio. |
 | **Móvil** | La dirección, el **código QR**, la **contraseña** de la página y el acceso desde fuera de casa. |
 | **Opciones** | Nivelar la cama antes de cada impresión, carpeta vigilada, avisos de ntfy, vigilancia de fallos, arrancar con Windows… |
-| **Home Assistant, Spoolman y Thingiverse…** | Conexión opcional con tu casa domótica y tus bobinas (ver [[Home Assistant|Home-Assistant]]). |
+| **Spoolman y Thingiverse…** | Tus bobinas en Spoolman (ver [[Bobinas y Spoolman|Bobinas-y-Spoolman]]) y la clave de Thingiverse. |
 | **Actividad** | Lo que va pasando con cada trabajo. |
 
 Si cierras la ventana con el servidor en marcha, sigue funcionando junto al reloj (clic derecho → **Salir** para cerrarlo).

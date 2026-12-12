@@ -19,7 +19,8 @@ Para curiosos. El código está en la carpeta `tools/kobra4_server` del reposito
 | `gcode_check.py`, `motion.py`, `overhangs.py` | La revisión del G-code, la simulación de la velocidad real (como Klipper) y la detección de voladizos. |
 | `preview.py` | Dibuja la imagen del modelo a partir del G-code. |
 | `library.py` | Mis impresiones, precios y gasto mensual. |
-| `homeassist.py`, `winhttp.py` | Home Assistant por Nabu Casa (WebSocket propio, sensores) y Spoolman; SSL de Windows de respaldo. |
+| `homeassist.py`, `winhttp.py` | Spoolman (en este PC, lo encuentra solo, o en su dirección); SSL de Windows de respaldo. |
+| `spoolman_installer/` | `Spoolman-Setup.exe`: Spoolman con su propio Python, arranque oculto con Windows. |
 | `spools.py`, `nfc_spools.py`, `ace_watch.py` | Gramos por bobina, alta por NFC, humedad del ACE y enlace solo de bobinas. |
 | `failwatch.py` | La vigilancia de fallos con la cámara. |
 | `orca_bridge.py`, `orca_presets.py` | El puente con el fork de Orca y los perfiles de filamento desde Spoolman. |

@@ -12,21 +12,19 @@ En **✏️ Editar ranuras**, toca una ranura y pon los gramos de la bobina al c
 
 ## Con Spoolman
 
-[Spoolman](https://github.com/Donkie/Spoolman) es un inventario de bobinas gratuito. Kobra 4 Server lo usa en vez de los gramos a mano, tanto si lo tienes como **complemento de Home Assistant** (conexión: ver [[Home Assistant|Home-Assistant]]) como **instalado por su cuenta en el PC** (abajo).
+[Spoolman](https://github.com/Donkie/Spoolman) es un inventario de bobinas gratuito. Kobra 4 Server lo usa en vez de los gramos a mano.
 
-### Instalar Spoolman en el PC (sin Home Assistant)
+### Instalar Spoolman en el PC
 
-*Desde la versión 31.* Si no usas Home Assistant:
+*Desde la versión 31.* Se instala en el mismo PC que Kobra 4 Server, con su propio instalador (sin Docker ni nada más):
 
-1. Instala **[Docker Desktop](https://www.docker.com/products/docker-desktop/)** y ábrelo una vez.
-2. En **PowerShell**, ejecuta una sola vez:
-   ```
-   docker run -d --name spoolman --restart unless-stopped -p 7912:8000 -v spoolman_data:/home/app/.local/share/spoolman -e TZ=Europe/Madrid ghcr.io/donkie/spoolman:latest
-   ```
-3. Abre **http://localhost:7912** en el navegador: es Spoolman. Arranca solo cada vez que se abre Docker.
-4. En Kobra 4 Server: **Home Assistant, Spoolman y Thingiverse…** → en *Spoolman sin Home Assistant* escribe `http://localhost:7912` (deja vacío lo de Home Assistant) → **Probar conexión** (debe decir cuántas bobinas tiene) → **Guardar** y reinicia el servidor.
+1. Descarga **`Spoolman-Setup.exe`** de las [Releases](https://github.com/chema6785/OrcaSlicer-Kobra4/releases) y ábrelo. No pide ser administrador.
+2. Deja marcada la casilla del **cortafuegos** (Windows pedirá permiso): así el móvil llega a Spoolman en casa.
+3. Al terminar, Spoolman arranca solo con Windows, sin ventana. Para verlo: menú Inicio → **Spoolman** (abre `http://localhost:7912` en el navegador; la primera vez tarda unos segundos).
 
-Funciona todo igual que con Home Assistant: ranuras, gasto, NFC, lista de la compra y perfiles de Orca. Solo los sensores de Home Assistant quedan apagados. Si Spoolman está en otro equipo de casa (un NAS, una Raspberry Pi), pon su dirección, por ejemplo `http://192.168.1.20:7912`.
+**En Kobra 4 Server no hay que configurar nada:** lo encuentra solo (en el registro sale "🧵 Spoolman encontrado"). Para comprobarlo: **Spoolman y Thingiverse…** → **Probar conexión**, que dice cuántas bobinas tiene.
+
+Tus bobinas se guardan aparte, en `%LOCALAPPDATA%\Spoolman`, con una copia de seguridad cada noche, y se conservan si desinstalas o actualizas Spoolman. Si ya tienes Spoolman en otro equipo de casa (un NAS, una Raspberry Pi), escribe su dirección en **Spoolman y Thingiverse…**, por ejemplo `http://192.168.1.20:7912`.
 
 - **Cada ranura se asocia a una bobina de Spoolman** en *✏️ Editar ranuras*: solo salen las bobinas que tienes, y el material y el color de la ranura se ponen solos.
 - **Al terminar cada impresión**, los gramos reales (del historial de la nube, repartidos por ranura) se restan de esa bobina en Spoolman. Si Spoolman no responde, se guardan y se mandan después.
@@ -56,9 +54,9 @@ Las bobinas de Anycubic llevan una **etiqueta RFID** con material, color, peso y
 
 El servidor crea la bobina (y, la primera vez, el fabricante Anycubic y ese filamento) con el **nombre de color oficial de Anycubic** (Orange, Peach Pink, Spring Leaf…) y su código SKU. Leer **la misma etiqueta otra vez** encuentra su bobina en vez de repetirla: sirve también para decir "esta va en la ranura 3".
 
-Necesita Spoolman, un móvil con NFC encendido y, normalmente, el PC. Si Home Assistant no responde en ese momento, la bobina queda **en espera** ⏳ y se añade sola cuando vuelva la conexión.
+Necesita Spoolman, un móvil con NFC encendido y, normalmente, el PC. Si Spoolman no responde en ese momento, la bobina queda **en espera** ⏳ y se añade sola cuando vuelva la conexión.
 
-**Sin el PC:** en ⚙️ Ajustes de la app, marca *Spoolman sin el PC*. La app copia la conexión a Spoolman la próxima vez que encuentre el PC, y desde entonces da de alta bobinas y muestra el stock directamente. Si Spoolman está instalado en el propio PC, la app solo llega a él con el PC encendido (en casa o por Tailscale).
+**Sin el PC:** en ⚙️ Ajustes de la app, marca *Spoolman sin el PC*. La app copia la dirección de Spoolman la próxima vez que encuentre el PC, y desde entonces da de alta bobinas y muestra el stock directamente. Como Spoolman está en el PC, sirve con Kobra 4 Server cerrado, pero el PC tiene que estar encendido (en casa o por Tailscale).
 
 ## Perfiles de filamento y calibración en OrcaSlicer
 

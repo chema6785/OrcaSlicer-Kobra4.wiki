@@ -6,7 +6,7 @@ Todo empieza en la página del móvil, en **Enviar un modelo**.
 
 - **Un archivo** del móvil: STL, 3MF, OBJ, STEP o un **ZIP** con varios.
 - **Un enlace**: directo al archivo, o la **página del modelo** en **Printables** o **Thingiverse**. El PC descarga sus archivos; si hay varios, salen todos marcados para elegir.
-  - Thingiverse necesita tu clave gratuita (thingiverse.com/developers → crear app → *App Token*), que se pega en *Home Assistant, Spoolman y Thingiverse…* del programa.
+  - Thingiverse necesita tu clave gratuita (thingiverse.com/developers → crear app → *App Token*), que se pega en *Spoolman y Thingiverse…* del programa.
   - **MakerWorld** no deja descargar desde otros programas: bájalo en el móvil y usa **Compartir → Kobra 4** (app de Android) o elige el archivo.
   - Si Printables o Thingiverse rechazan al PC (a veces bloquean programas), el aviso te dirá que hagas lo mismo.
 - **"Compartir" de Android**: desde Drive, Descargas o el navegador, elige **Kobra 4** y el archivo llega a la página.

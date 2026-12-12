@@ -16,7 +16,6 @@ Palabras que salen en esta wiki, explicadas sin tecnicismos.
 
 **G-code** — El archivo con las instrucciones que sigue la impresora, movimiento a movimiento. Sale de **laminar** un modelo.
 
-**Home Assistant** — Programa de domótica para controlar la casa. **Nabu Casa** es su servicio para acceder desde fuera.
 
 **Laminar** — Convertir un modelo 3D (STL, 3MF…) en capas y en G-code. Lo hace OrcaSlicer.
 

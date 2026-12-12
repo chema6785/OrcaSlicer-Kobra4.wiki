@@ -40,4 +40,4 @@ Las versiones nuevas se instalan **encima** de la anterior sin perder los ajuste
 
 La notificación fija es la que mantiene la app al tanto de la impresora. Si te molesta, silencia el canal "Estado de la impresora" en los ajustes de Android, o apaga los avisos en la app.
 
-> Con *Spoolman sin el PC*, el token de Home Assistant queda guardado en el móvil. Si pierdes el móvil, bórralo en tu perfil de Home Assistant → Seguridad. Al desmarcar la opción la app lo olvida.
+> Con *Spoolman sin el PC*, la app guarda la dirección de Spoolman. Al desmarcar la opción la olvida.

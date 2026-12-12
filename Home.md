@@ -24,7 +24,6 @@ Móvil ──(página, "Compartir" o carpeta)──▶ PC con Kobra 4 Server ─
 - 📷 **Ver la cámara** y recibir la foto de la pieza al terminar; vigilancia de fallos experimental. → [[Cámara y vigilancia de fallos|Cámara-y-vigilancia-de-fallos]]
 - ⭐ **Reimprimir sin volver a laminar**, cola de impresiones y **lo que gastas en filamento** cada mes. → [[Mis impresiones y gasto|Mis-impresiones-y-gasto]]
 - 🧵 **Saber cuánto filamento te queda** en cada bobina, con o sin Spoolman, y dar de alta bobinas Anycubic **por NFC**. → [[Bobinas y Spoolman|Bobinas-y-Spoolman]]
-- 🏠 **Sensores en Home Assistant** para tus automatizaciones. → [[Home Assistant|Home-Assistant]]
 - 🔔 **Avisos en el móvil** al laminar, empezar y terminar. → [[Avisos]]
 - 🌍 **Usarlo fuera de casa** de forma segura. → [[Fuera de casa con Tailscale|Fuera-de-casa-con-Tailscale]]
 - 💻 **Sacar más partido a OrcaSlicer en el PC**: bobinas en el diálogo de imprimir, plugin de revisión y perfiles de filamento desde Spoolman. → [[OrcaSlicer del PC|OrcaSlicer-del-PC]]
@@ -41,7 +40,7 @@ Móvil ──(página, "Compartir" o carpeta)──▶ PC con Kobra 4 Server ─
 - Una **Anycubic Kobra 4** (con o sin ACE 2 Pro) y una cuenta de **Anycubic Cloud**.
 - Un **PC con Windows** encendido cuando quieras laminar (para Linux/Mac hay una versión con Python: [[Carpeta vigilada y recetas|Carpeta-vigilada-y-recetas]]).
 - Un **móvil** (cualquier navegador; la app es solo para Android).
-- Opcional: Tailscale, ntfy, Home Assistant con Spoolman.
+- Opcional: Tailscale, ntfy y Spoolman (con su instalador para el PC).
 
 > El PC es quien lamina y habla con la nube: tiene que estar encendido con Kobra 4 Server abierto. Para lo que no necesita laminar (ver la impresora, la cámara, imprimir algo que ya está en la nube) la app de Android tiene un **modo sin PC**.
 

@@ -43,7 +43,7 @@ Está hecho y probado para la **Kobra 4 con ACE 2 Pro**. Otras Anycubic con Anyc
 ## Seguridad
 
 - La **contraseña** protege la página; elígela tú si la vas a usar fuera de casa.
-- `config.json` guarda tu token de Anycubic (y, si los pones, el de Home Assistant y la clave de Thingiverse): **no lo compartas ni lo subas a internet**.
+- `config.json` guarda tu token de Anycubic (y, si la pones, la clave de Thingiverse): **no lo compartas ni lo subas a internet**.
 - El fork de Orca entra con la clave de `orca_bridge.json`, que cambia cada vez que se abre el servidor y solo vale desde el mismo PC.
 - Los botones *Pausar* / *Ignorar* del aviso de fallo llevan una clave de un solo uso.
 - **No abras puertos en el router**: usa Tailscale.
