@@ -27,7 +27,7 @@ Para laminar algo nuevo hace falta el PC.
 
 ## Instalarla
 
-1. Descarga **`Kobra4.apk`** desde GitHub: **Actions → Build Kobra 4 Android app → la última ejecución → Artifacts** (viene en un ZIP).
+1. Descarga **`Kobra4.apk`** de **[Releases](https://github.com/chema6785/OrcaSlicer-Kobra4/releases)** desde el móvil.
 2. Ábrela en el móvil. Android pedirá permiso para instalar apps de ese origen: acéptalo. Como no viene de Google Play puede avisar de que es de un desarrollador desconocido: **Instalar de todas formas**.
 3. Al abrirla busca el PC. Pon la **contraseña** de la página y, si usas Tailscale, la dirección `https://….ts.net` en "fuera de casa" (si Tailscale ya estaba activo en el PC, se rellena sola).
 4. Acepta los **avisos**. Para el widget: mantén pulsada la pantalla de inicio → Widgets → Kobra 4.

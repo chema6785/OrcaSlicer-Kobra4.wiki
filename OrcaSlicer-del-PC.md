@@ -30,7 +30,7 @@ El fork trae el sistema de **plugins de OrcaSlicer** (en Python). Nuestro plugin
 
 ### Instalarlo
 
-1. Descarga `kobra4_review_any.py` (carpeta `tools/kobra4_server/orca_plugin` del repositorio).
+1. Descarga `kobra4_review_any.py` de **[Releases](https://github.com/chema6785/OrcaSlicer-Kobra4/releases)**.
 2. En Orca, abre **Plugins**, pulsa la flecha ▾ junto a *Instalar plugin* → **Instalar plugin local** y elige el archivo.
 3. **Actívalo** y acepta los permisos que pide: leer `orca_bridge.json`, hablar con Kobra 4 Server en este PC (`127.0.0.1`), usar un hilo y escribir sus perfiles en tu carpeta de perfiles de Orca.
 

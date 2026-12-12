@@ -6,7 +6,7 @@ Necesitas tres cosas: **el fork de OrcaSlicer**, **Kobra4Server.exe** en el PC y
 
 Kobra 4 Server lamina con el fork **OrcaSlicer-Kobra4**, que trae la Kobra 4 y la conexión con Anycubic Cloud.
 
-1. Instálalo (o descomprime la versión portátil).
+1. Descárgalo de **[Releases](https://github.com/chema6785/OrcaSlicer-Kobra4/releases)** (`OrcaSlicer-Kobra4_Windows_Installer_x64.exe`, o el `.zip` portable) e instálalo o descomprímelo.
 2. Añade la impresora **Anycubic Kobra 4** y, en su conexión (icono de señal junto a «Impresora»), pulsa **Log in to Anycubic** e inicia sesión con tu cuenta.
 3. Abre la pestaña **Dispositivo**: deberías ver la impresora y el ACE.
 
@@ -14,7 +14,7 @@ Kobra 4 Server lamina con el fork **OrcaSlicer-Kobra4**, que trae la Kobra 4 y l
 
 ## 2. Kobra4Server.exe (PC)
 
-1. Descárgalo desde GitHub: **Actions → Build Kobra 4 Server → la última ejecución → Artifacts** (viene en un ZIP). No hace falta instalar Python.
+1. Descarga **`Kobra4Server.exe`** de **[Releases](https://github.com/chema6785/OrcaSlicer-Kobra4/releases)**. No hace falta cuenta de GitHub ni instalar Python.
 2. Ábrelo. Windows puede avisar porque no está firmado: **Más información → Ejecutar de todas formas**.
 3. El programa encuentra solo OrcaSlicer y tu token de Anycubic, y arranca el servidor.
 
